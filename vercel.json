@@ -1,9 +1,3 @@
 {
-  "version": 2,
-  "rewrites": [
-    {
-      "source": "/",
-      "destination": "/HFMS Audiobook page prototype (3).html"
-    }
-  ]
+  "version": 2
 }
